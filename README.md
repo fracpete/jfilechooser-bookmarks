@@ -58,7 +58,7 @@ public class Default {
 ```
 
 
-## Custom properties handler ##
+## Custom properties handler
 The following example uses a custom properties handler (and therefore custom factory and panel) for storing the bookmarks as Java properties in `$HOME/.jfcb.props`:
 
 ```java
